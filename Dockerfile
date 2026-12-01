@@ -27,7 +27,7 @@ RUN mv kubevious-$(node -p -e "require('./package.json').version").tgz kubevious
 
 ###############################################################################
 # Step 2 : Runner image
-FROM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5
+FROM node:25-alpine@sha256:bdf2cca6fe3dabd014ea60163eca3f0f7015fbd5c7ee1b0e9ccb4ced6eb02ef4
 RUN apk update && apk upgrade && \
     apk --no-cache add ca-certificates bash openssl git curl wget jq
 # DATA
