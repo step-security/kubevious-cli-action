@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "kubevious/cli",
+    "synced_tag": "v1.0.64",
+    "synced_commit": "880eca26397f94e9b6c7d848968f50a56baebafc",
+    "archived": false
+  }
+}
